@@ -1,0 +1,47 @@
+@use "../vars" as vars;
+
+/* FOOTER */
+.site-footer {
+  background-color: var(--color-accent);
+  color: var(--color-ink-inverse);
+  padding-top: 44px;
+  padding-bottom: 44px;
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: vars.$card-gap;
+  }
+
+  &__author {
+    margin: 0;
+    font-size: var(--font-size-h3);
+    font-weight: 500;
+    line-height: 1.25;
+  }
+
+  &__copy {
+    margin: 0;
+    font-size: var(--font-size-xs);
+    opacity: 0.85;
+  }
+}
+
+// .site-footer__inner {
+//   display: flex;
+//   flex-direction: column;
+//   gap: vars.$card-gap;
+// }
+
+// .site-footer__author {
+//   margin: 0;
+//   font-size: var(--font-size-h3);
+//   font-weight: 500;
+//   line-height: 1.25;
+// }
+
+// .site-footer__copy {
+//   margin: 0;
+//   font-size: var(--font-size-xs);
+//   opacity: 0.85;
+// }

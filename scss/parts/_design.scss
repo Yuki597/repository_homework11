@@ -1,0 +1,54 @@
+/* ПЕРША СЕКЦІЯ Design and Layout */
+.hero {
+  background-color: var(--color-bg-gray);
+  padding-bottom: 140px;
+}
+
+.hero__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* max-width: 600px;  */
+  margin-inline: auto;
+}
+
+.hero__title {
+  margin: 0 0 60px;
+  font-size: var(--font-size-h1);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--color-ink-primary);
+}
+
+.hero__text {
+  margin: 0 0 60px;
+  min-width: 0;
+  max-width: 540px;
+  overflow-wrap: anywhere;
+}
+
+/* Button Block */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 40px;
+  font-size: var(--font-size-xs);
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: none;
+  border-radius: var(--radius-none);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.btn--primary {
+  color: var(--color-ink-inverse);
+  background-color: var(--color-accent);
+}
+
+.btn--primary:hover {
+  background-color: var(--color-accent-hover);
+}

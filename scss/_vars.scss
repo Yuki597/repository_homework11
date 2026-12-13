@@ -1,0 +1,38 @@
+$card-gap: 8px;
+
+@mixin centered-column($gap: null) {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  @if $gap != null {
+    gap: $gap;
+  }
+}
+
+:root {
+  --color-accent: #34547a;
+  --color-accent-hover: #27405e;
+  --color-bg-gray: #eeeff1;
+  --color-surface-light: #ffffff;
+  --color-ink-primary: #1a1a1a;
+  --color-ink-secondary: #727272;
+  --color-ink-inverse: #ffffff;
+  --text-primary: #2f2f2c;
+  --border-card: #e7e4dc;
+
+  --font-sans:
+    "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-size-base: 16px;
+  --font-size-sm: 14px;
+  --font-size-xs: 13px;
+  --font-size-h1: 48px;
+  --font-size-h2: 32px;
+  --font-size-h3: 21px;
+
+  --container-max: 1200px;
+  --container-gutter: 50px;
+  --radius-none: 0px;
+  --transition-fast: 0.2s ease;
+}
